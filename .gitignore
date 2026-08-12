@@ -1,0 +1,27 @@
+# 编译输出
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# 敏感配置（含密码/密钥）
+src/main/resources/application-local.yml
+src/main/resources/application-prod.yml
+.env
+*.env
+
+# 上传文件
+uploads/
+
+# 日志
+*.log
+logs/
+
+# 系统
+.DS_Store
+Thumbs.db
